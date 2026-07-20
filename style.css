@@ -1,0 +1,247 @@
+*, *::before, *::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Затишна кавово-дерев'яна кольорова гама */
+body {
+    background-color: #2b211e; /* Глибокий темний шоколад */
+    color: #f2e9e1;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header {
+    background: #1c1514; /* Темно-кавовий хрип */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    border-bottom: 2px solid #d4a373; /* М'який деревнево-карамельний акцент */
+}
+
+ul, ol {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    height: 80px;
+    width: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #e7c3a3; /* Ніжно-кремовий обідок */
+}
+
+.menu {
+    display: flex;
+    gap: 40px;
+}
+
+.menu__link {
+    padding: 20px 40px;
+    background: #d4a373; /* Карамельний колір кнопок */
+    color: #2b211e;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.menu__link:hover {
+    background: #faedcd; /* М'який молочний */
+    color: #2b211e;
+}
+
+.hero {
+    background: linear-gradient(rgba(43, 33, 30, 0.75), rgba(43, 33, 30, 0.75)), url(https://i.pinimg.com/736x/00/2a/ea/002aea2b7fc98bc2ccf33acc61f2e1d1.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.title {
+    font-size: 80px;
+    color: #faedcd;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6); 
+    font-weight: 900;
+    letter-spacing: 4px;
+}
+
+.hero-subtitle {
+    font-size: 24px;
+    color: #e7c3a3;
+    margin-top: 10px;
+}
+
+.button {
+    display: inline-block;
+    font-size: 20px;
+    background: #e7c3a3; 
+    padding: 20px 40px;
+    color: #2b211e;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: all 300ms linear;
+    margin-top: 40px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.button:hover {
+    background: #d4a373;
+    color: #fff;
+    box-shadow: 0 6px 20px rgba(212, 163, 115, 0.4);
+}
+
+.advantages {
+    padding: 100px 0;
+    background: #2b211e;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 48px;
+    margin-bottom: 60px;
+    color: #faedcd;
+}
+
+.advantages-list {
+    display: flex;
+    gap: 30px;
+}
+
+.advantage {
+    background: #3a2e2b; 
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #4a3b37;
+    transition: transform 0.3s ease;
+}
+
+.advantage:hover {
+    transform: translateY(-5px);
+    border-color: #d4a373;
+}
+
+.advantage h3 {
+    color: #e7c3a3;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.advantage p {
+    color: #dddad6;
+    line-height: 1.6;
+}
+
+.menu-preview {
+    padding: 100px 0;
+    background: #1c1514; 
+}
+
+.cards {
+    display: flex;
+    gap: 30px;
+}
+
+.card {
+    background: #3a2e2b;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,.4);
+    border: 1px solid #4a3b37;
+    flex: 1;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    border-color: #e7c3a3;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.card h3 {
+    padding: 15px 15px 5px;
+    color: #faedcd;
+}
+
+.card p {
+    padding: 0 15px 15px;
+    color: #d4a373;
+    font-weight: bold;
+}
+
+.page-padding {
+    padding-bottom: 80px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.project-card {
+    overflow: hidden;
+    border-radius: 12px;
+    border: 2px solid #d4a373;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: scale(1.02);
+    border-color: #faedcd;
+    box-shadow: 0 0 20px rgba(212, 163, 115, 0.3);
+}
+
+.project-card__img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.text {
+    font-size: 20px;
+    line-height: 1.8;
+    color: #dddad6;
+}
+
+.text strong {
+    color: #e7c3a3;
+}
+
+.footer {
+    background: #140f0e;
+    padding: 40px 0;
+    border-top: 2px solid #d4a373;
+}
